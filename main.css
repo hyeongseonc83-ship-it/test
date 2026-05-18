@@ -1,0 +1,287 @@
+/* 1. 기본 설정 및 폰트 */
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans KR', sans-serif; color: #333; line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* 2. 헤더 (상단바) */
+.header { height: 80px; display: flex; align-items: center; background: #fff; border-bottom: 1px solid #f9f9f9; }
+.header-flex { display: flex; justify-content: space-between; width: 100%; align-items: center; }
+.logo-wrapper { display: flex; align-items: center; text-decoration: none; gap: 8px; }
+.logo-symbol { height: 40px; }
+.logo-text { font-family: 'Jua', sans-serif; font-size: 28px; color: #5d4037; }
+.wish-btn { background: none; border: none; font-size: 24px; color: #eee; cursor: pointer; }
+
+/* 3. 메인 비주얼 영역 */
+.main-content { background-color: #FFF8F2; padding: 60px 0; }
+.main-flex { display: flex; align-items: center; gap: 40px; }
+.hero-left { flex: 1.2; }
+.hero-right { flex: 1; text-align: right; }
+.main-img { max-width: 100%; height: auto; }
+
+.main-title { font-size: 44px; font-weight: 900; line-height: 1.3; margin-bottom: 20px; }
+.highlight-pink { color: #ff6e87; }
+.sub-title { font-size: 18px; font-weight: bold; color: #888; margin-bottom: 35px; }
+
+/* 금액 입력 카드 */
+.search-card { background: #fff; padding: 30px; border-radius: 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.03); }
+.card-label { font-weight: 700; margin-bottom: 15px; }
+.input-row { display: flex; gap: 10px; align-items:stretch; margin-bottom: 15px; }
+.price-box { flex: 1; border: 1px solid #eee; border-radius: 12px; display: flex; align-items: center; padding: 0 15px; background: #fcfcfc; }
+.currency { display: flex; justify-content: left; align-items: center; font-weight: bold; font-size: large; color: #555; margin-right: 10px; height: 50px; width: 25px; background-color: #f9f9f9; border-right: 1px solid #eee; flex-shrink:0;}
+.price-input { border: none; background: none; outline: none; flex: 1; font-size: 16px; display: flex;}
+.submit-btn { background: #ff8e8e; color: #fff; border: none; padding: 0 20px; border-radius: 12px; font-weight: bold; cursor: pointer; }
+.tag { background: #f5f5f5; border: none; padding: 8px 15px; border-radius: 8px; font-size: 14px; color: #666; cursor: pointer; margin-right: 5px; }
+.tip { font-size: 18px; color: #999; margin-top: 15px; }
+
+/* 4. 추천 코스 섹션 (레이아웃 핵심) */
+.recommend-section { padding: 40px 0; background-color: #fff; }
+.recommend-container { display: flex; flex-direction: column; align-items: flex-start; }
+.section-header { width: 100%; margin-bottom: 5px; }
+.section-title { font-family: 'Jua', sans-serif; font-size: 32px; }
+
+/* 카드 그리드 배치 */
+.course-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; width: 100%; }
+.card-top{
+    display: flex; align-items: start; flex-direction: column;
+}
+.card-desc{
+    font-size:small; color: #666; margin-top: 5px;
+}
+
+/* 카드 공통 디자인 */
+.course-card { 
+    border: 1px solid #eee; border-radius: 24px; padding: 15px 20px; 
+    text-align: center; background: #fff; display: flex; flex-direction: column; 
+    min-height: 250px; /* 카드 높이 균일화 */
+}
+
+/* 카드 상단 포인트 컬러 */
+.card-green { border-top: 8px solid #e8f5e9; }
+.card-purple { border-top: 8px solid #f3e5f5; }
+.card-yellow { border-top: 8px solid #fff9c4; }
+
+.price-tag { display: inline-block; padding: 4px 12px; border-radius: 15px; font-size: 12px; font-weight: bold; margin-bottom: 15px; }
+.card-green .price-tag { background: #e8f5e9; color: #4caf50; }
+.card-purple .price-tag { background: #f3e5f5; color: #9c27b0; }
+.card-yellow .price-tag { background: #fff9c4; color: #fbc02d; }
+
+.card-info { font-size: 13px; color: #666; margin-top: 10px; }
+
+/* 경로 아이콘 정렬 */
+.course-path {  
+    display: flex; align-items: center; justify-content: space-between; 
+    padding: 10px 0; margin: 0px 0; 
+}
+.path-node { display: flex; flex-direction: column; align-items: center; flex: 1; gap: 5px; }
+.node-icon { font-size: 20px; }
+.node-name { font-size: 11px; font-weight: bold; color: #333; }
+.node-price { font-size: 10px; color: #999; }
+.path-arrow { color: #ddd; font-size: 12px; }
+
+.card-green .more-btn { color: #4caf50; text-decoration: none; font-size: 13px; font-weight: bold;  border-top: 1px dashed #4caf50; padding: 5%;}
+.card-purple .more-btn { color: #9c27b0; text-decoration: none; font-size: 13px; font-weight: bold; border-top: 1px dashed #9c27b0; padding: 5%;}
+.card-yellow .more-btn { color: #fbc02d; text-decoration: none; font-size: 13px; font-weight: bold; border-top: 1px dashed #fbc02d; padding: 5%;}
+/* 1. 모바일에서 가로 스크롤이 생기는 것 방지 */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* 2. 화면이 1024px보다 작아질 때 (태블릿 & 노트북) */
+@media (max-width: 1024px) {
+    .main-flex {
+        flex-direction: column !important; /* 메인 이미지와 검색창을 위아래로 */
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero-right {
+        order: -1; /* 이미지를 글자보다 위로 올림 */
+        width: 100%;
+    }
+
+    .main-img {
+        max-width: 80%; /* 이미지 크기 적절히 조절 */
+        margin: 0 auto;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr); /* 카드를 2열로 배열 */
+        gap: 15px;
+    }
+}
+
+/* 3. 화면이 768px보다 작아질 때 (스마트폰 핵심!) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px; /* 양옆 여백 줄임 */
+    }
+
+    .main-title {
+        font-size: 28px !important; /* 제목 크기 줄여서 안 겹치게 함 */
+    }
+
+    .search-card {
+        padding: 20px;
+    }
+
+    .input-row {
+        flex-direction: column; /* ₩ 입력창과 버튼을 위아래로 쌓음 */
+    }
+
+    .submit-btn {
+        width: 100%; /* 버튼을 가로로 꽉 차게 */
+        height: 50px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr !important; /* 카드를 무조건 1줄에 하나씩! */
+    }
+
+    .course-card {
+        min-height: auto; /* 높이 고정을 풀어서 내용에 맞게 늘어나게 함 */
+    }
+
+    /* 카드 안의 경로(아이콘)들이 너무 좁을 때 줄바꿈 허용 */
+    .course-path {
+        flex-wrap: wrap; 
+        justify-content: center;
+        gap: 10px;
+    }
+}
+/* 5. 결과 페이지 전용 스타일 */
+.result-summary {
+    background-color: #FFFDF8;
+    padding: 40px 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.summary-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-retry-box {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.summary-title {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.retry-btn {
+    background: #fff;
+    border: 1px solid #ff8e8e;
+    color: #ff8e8e;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.retry-btn:hover {
+    background: #ff8e8e;
+    color: #fff;
+}
+
+/* 카드 내부 하단 버튼 */
+.action-btn {
+    width: 100%;
+    border: none;
+    padding: 12px 0;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.green-btn {
+    background-color: #e8f5e9;
+    color: #4caf50;
+}
+.green-btn:hover {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+/* 결과 페이지 전용 좌우 레이아웃 */
+.result-flex-layout {
+    display: flex;
+    gap: 30px;          /* 카드와 지도 사이의 간격 */
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* 왼쪽 사이드바 (카드 영역) */
+.result-sidebar {
+    flex: 1;            /* 화면 비율 비율 조정 (총 3.5 중 1 차지) */
+    max-width: 400px;   /* 카드가 너무 펑퍼짐해지지 않도록 최대 너비 제한 */
+    width: 100%;
+}
+
+/* 오른쪽 지도 영역 */
+.result-map-area {
+    flex: 2.5;          /* 지도가 더 넓게 보이도록 비율 배정 */
+    width: 100%;
+    position: sticky;   /* 스크롤을 내려도 지도가 화면에 고정되게 함 */
+    top: 20px;
+}
+
+/* 실제 지도 박스 스타일 */
+.map-container {
+    width: 100%;
+    height: 600px;      /* 지도 높이 시원하게 지정 */
+    background-color: #fcfcfc;
+    border: 1px solid #eee;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    overflow: hidden;
+}
+
+/* 지도 연결 전 보여줄 임시 안내 문구 */
+.map-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #aaa;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+/* 📱 모바일 버전 반응형 대응 */
+/* 결과 페이지 모바일 반응형 조절 */
+@media (max-width: 768px) {
+    .search-retry-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .summary-title {
+        font-size: 20px;
+    }
+}
+@media (max-width: 900px) {
+    .result-flex-layout {
+        flex-direction: column; /* 모바일에서는 다시 위아래로 쌓이게 */
+    }
+    
+    .result-sidebar {
+        max-width: 100%;    /* 모바일에서는 카드가 가로로 꽉 차게 */
+    }
+    
+    .map-container {
+        height: 350px;      /* 모바일 환경에 맞게 지도 높이 축소 */
+    }
+}
